@@ -1,8 +1,9 @@
+
 # Celumusa Vincent Mkhatshwa
 
-**BSc Information Technology (Final Year) | Software Development | Data Analytics & Business Intelligence | Mathematics Educator**
+**Information Technology Professional | Software Development | Artificial Intelligence | Data Analytics & Business Intelligence | Mathematics Educator**
 
-Based in Johannesburg, South Africa. I combine hands-on software and data project experience with over seven years in Mathematics education, communication and leadership. My technical interests span full-stack applications, databases, Power BI-supported analysis, artificial intelligence, information systems and technology-enabled business operations.
+Based in Johannesburg, South Africa. I combine hands-on software and data project experience with over seven years in Mathematics education, communication and leadership. My technical interests span full-stack development, Artificial Intelligence, machine learning, data analytics, business intelligence, Power BI, Microsoft Excel, databases, computer networks, information security, Linux systems and technology-enabled business operations.
 
 [Virtual CV](https://ccv254.github.io/virtual-cv/) · [LinkedIn](https://www.linkedin.com/in/celumusa-mkhatshwa-08054617b/) · [Email](mailto:celumusa99@gmail.com)
 
@@ -53,16 +54,22 @@ Configured an Ubuntu virtual machine in Oracle VirtualBox, Guest Additions and s
 | --- | --- |
 | Programming | Java, C#, Python, C++, JavaScript, SQL, HTML5, CSS3 |
 | Software development | React, Vite, Node.js, Express, ASP.NET, responsive UI design, object-oriented programming |
-| Data & BI | Power BI visual interpretation, Excel, Excel QM, statistics, decision support, business reporting |
-| Databases | Oracle SQL, SQL Server, MySQL, SQLite, relational modelling, joins, views, indexes |
-| AI & machine learning | scikit-learn, K-Means clustering, model evaluation, Teachable Machine |
-| Systems & security | Ubuntu Linux, Bash, VirtualBox, computer networks, operating systems, information security |
+| Data Analytics & Business Intelligence | Power BI, Microsoft Excel, Excel QM, statistics, decision support, business reporting |
+| Databases | Oracle SQL, SQL Server, MySQL, PostgreSQL, SQLite, relational modelling, joins, views, indexes |
+| Artificial Intelligence & Machine Learning | scikit-learn, K-Means clustering, model evaluation, Teachable Machine |
+| Systems, Networking & Information Security | Ubuntu Linux, Bash, Oracle VirtualBox, Computer Networks, operating systems, information security |
 | Delivery | Git, GitHub, collaboration, technical manuals, integration testing and troubleshooting |
 
 ## Education & academic achievements
 
-**Bachelor of Science in Information Technology** - North-West University (final year; expected 2026)  
-- Last recorded results: **328 of 392 credits**, **78.70% cumulative average**, **22 distinctions** across 2024-2026; 2026 average **82.82%**.
+**Bachelor of Science in Information Technology with Distinction** - North-West University (2024-2026)
+
+- Qualification level: **NQF Level 7**
+- Completed credits: **392/392 (100%)**
+- Cumulative academic average: **79%**
+- Final-year academic average: **82%**
+- Total distinctions: **25**
+- Core Modules: **Computer Programming (CMPG)**
 - Coursework includes Advanced Databases, Artificial Intelligence, Decision Support Systems, Computer Networks, Operating Systems, Information Security, Systems Analysis and Design, and Programming.
 
 **Bachelor of Education (Mathematics and Physics)** - University of the Witwatersrand (2018).
@@ -88,7 +95,7 @@ Coordinated youth football activities, fixtures and communication.
 
 ## Career direction
 
-Interested in graduate and junior roles in **software development, data analytics, business intelligence, business analysis, information systems and technology management**. I aim to connect technical development with business strategy and leadership, alongside further postgraduate and MBA ambitions.
+Interested in opportunities in **software development, Artificial Intelligence, data analytics, business intelligence, business analysis, information systems and technology management**. I aim to connect technical development with business strategy and leadership, alongside further postgraduate and MBA ambitions.
 
 ---
 
