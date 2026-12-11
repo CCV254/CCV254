@@ -5,7 +5,7 @@
 
 Based in Johannesburg, South Africa. I combine hands-on software and data project experience with over seven years in Mathematics education, communication and leadership. My technical interests span full-stack development, Artificial Intelligence, machine learning, data analytics, business intelligence, Power BI, Microsoft Excel, databases, computer networks, information security, Linux systems and technology-enabled business operations.
 
-[Virtual CV](https://ccv254.github.io/virtual-cv/) · [LinkedIn](https://www.linkedin.com/in/celumusa-mkhatshwa-08054617b/) · [Email](mailto:celumusa99@gmail.com)
+[Virtual CV](https://ccv254.github.io/virtual-cv/) · [LinkedIn](https://www.linkedin.com/in/celumusa-vincent-mkhatshwa-08054617b/) · [Email](mailto:celumusa99@gmail.com)
 
 ## Featured work
 
@@ -99,4 +99,4 @@ Interested in opportunities in **software development, Artificial Intelligence, 
 
 ---
 
-[Explore my full Virtual CV](https://ccv254.github.io/virtual-cv/) · [Connect on LinkedIn](https://www.linkedin.com/in/celumusa-mkhatshwa-08054617b/)
+[Explore my full Virtual CV](https://ccv254.github.io/virtual-cv/) · [Connect on LinkedIn](https://www.linkedin.com/in/celumusa-vincent-mkhatshwa-08054617b/)
